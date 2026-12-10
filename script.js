@@ -1,112 +1,116 @@
 const portfolioData = {
   name: "Sreeman Reddy Gokula",
   heroTitle: "Hello, I am Sreeman!",
-  role: "Aspiring Software Engineer | GenAI & Full-Stack Developer",
+  role: "Third-year Computing Science student at the University of Alberta",
   initials: "SR",
   githubUsername: "sreeman7",
   profileImage: "assets/profile.JPG",
   about: [
-    "I’m a Computer Science student and aspiring Software Engineer with a strong interest in Generative AI and full-stack development. I enjoy building practical, user-focused applications and turning ideas into reliable products. I like working across the stack, from clean front-end interfaces to backend APIs and data-driven features. I’m currently focused on improving my skills in modern web development, problem solving, and AI-powered application building.",
-    "Outside of tech, I enjoy marathon running, traveling, and hiking, which help me stay disciplined, curious, and motivated.",
-    "",
-    "WHY WORK WITH ME?",
-    "I bring a never-give-up mindset and stay consistent through difficult problems until they are solved.",
-    "I think independently, challenge default thinking, and look for smarter ways to build real-world solutions.",
-    "I combine full-stack development with GenAI curiosity to deliver practical, product-focused results."
+    "I'm a third-year Computing Science student in the Artificial Intelligence option at the University of Alberta. I build full-stack software and AI/ML applications, and I'm developing my skills in cybersecurity fundamentals, cloud, and DevOps.",
+    "Outside of computing, I enjoy running marathons, travelling, hiking, and training in taekwondo."
   ],
   facts: [
-    "Based in Edmonton, AB",
-    "Open to Software Engineer Intern | Full-Stack & GenAI Developer",
-    "Interests: Full-stack web development, Generative AI and AI-powered applications, Building scalable APIs and backend systems"
+    "Edmonton, Alberta",
+    "Available for Winter, Summer, and Fall 2027 internships and co-ops"
   ],
   education: [
     {
       school: "University of Alberta",
-      meta: "BSc in Computing Science | 2024 - 2028",
+      meta: "BSc in Computing Science, Artificial Intelligence Option | Expected 2028",
       points: [
-        "Relevant focus on software engineering, algorithms, and systems.",
-        "Built academic and personal projects in full-stack development.",
-        "Developing hands-on projects in full-stack web development and API integration.",
-        "Exploring Generative AI concepts and applying them in practical software projects."
+        "Third-year student with interests in software development, AI/ML, cybersecurity fundamentals, and cloud and DevOps."
       ]
     }
   ],
   experience: [
     {
-      role: "Software Developer Intern",
-      meta: "Student Consultant | May 2025 - August 2025",
+      role: "Undergraduate Research Assistant, Mathematical Billiards Project",
+      meta: "University of Alberta | May 2026 to September 2026",
       points: [
-        "Analyzed 8+ business workflows to identify inefficiencies and opportunities for digital process improvement.",
-        "Built 4 lightweight AI-enabled workflows for reporting and summarization, reducing recurring manual effort by ~30%.",
-        "Gathered requirements from cross-functional stakeholders and translated them into 3 implementation-ready solution plans.",
-        "Delivered executive-ready presentations to 10+ stakeholders, summarizing recommendations, trade-offs, and adoption steps."
+        "Investigated periodic trajectories and illumination in polygonal billiards through computational experiments.",
+        "Ran parameter searches, verified geometric coverings, and documented results for the research team."
       ]
+    },
+    {
+      role: "Student Consultant, Digital Transformation & Automation",
+      meta: "May 2025 to August 2025",
+      points: [
+        "Analyzed business workflows and built AI-assisted workflows for reporting and summarization.",
+        "Gathered stakeholder requirements and presented implementation recommendations."
+      ]
+    },
+    {
+      role: "Athletics Event Staff",
+      meta: "Event Operations",
+      points: []
     }
   ],
-  fallbackProjects: [
+  featuredProjects: [
     {
-      title: "TaskFlow Platform",
-      description: "Task automation dashboard with auth, analytics, and workflow templates.",
-      tags: ["React", "Node.js", "PostgreSQL"],
-      link: "#",
-      linkLabel: "View Project"
+      title: "DevPilot AI",
+      description: "AI developer copilot for code review, voice debugging, and documentation research. Built for the 2026 Amazon Nova AI Hackathon.",
+      tags: ["React", "FastAPI", "Python", "Amazon Bedrock", "Amazon Nova"],
+      link: "https://github.com/sreeman7/devpilot-ai"
     },
     {
-      title: "Commerce UI Revamp",
-      description: "Redesigned product browsing experience to improve clarity and conversion.",
-      tags: ["Next.js", "UX", "Accessibility"],
-      link: "#",
-      linkLabel: "View Project"
+      title: "Cross-Platform Automation",
+      description: "Full-stack workflow that processes Instagram Reels, generates captions, publishes to TikTok, and tracks job status.",
+      tags: ["Python", "FastAPI", "Celery", "React"],
+      link: "https://github.com/sreeman7/Cross-Platform-Automation"
     },
     {
-      title: "Insights Engine",
-      description: "Reporting app that converts product events into decision-ready summaries.",
-      tags: ["Python", "REST APIs", "Dashboard"],
-      link: "#",
-      linkLabel: "View Project"
+      title: "SciMentor",
+      description: "Independent mentoring portal with meeting scheduling, private messaging, and resource sharing.",
+      tags: ["Next.js", "TypeScript", "Supabase", "PostgreSQL"],
+      link: "https://github.com/sreeman7/SciMentor"
     },
     {
-      title: "Portfolio Website",
-      description: "Personal website with structured sections, animations, and contact flow.",
-      tags: ["HTML", "CSS", "JavaScript"],
-      link: "#",
-      linkLabel: "View Project"
+      title: "YardSense",
+      description: "natHacks 2026 team prototype for construction equipment planning. I contributed to group allocation, schedule replanning, and CSV imports.",
+      tags: ["Python", "FastAPI", "React", "SQLite", "PuLP"],
+      link: "https://github.com/singhg349-wq/yardsense-nathacks26"
+    },
+    {
+      title: "Blackout Protocol OS",
+      description: "Offline-first iOS decision-support app for Alberta power outages, with explainable risk assessments and local data storage.",
+      tags: ["Next.js", "TypeScript", "React", "Capacitor"],
+      link: "https://github.com/sreeman7/One-Stack_Blackout-Protocol-OS"
+    },
+    {
+      title: "RunRoute AI",
+      description: "Map-based running route planner that turns shapes, text, and image outlines into route designs and supports GPX and KML export.",
+      tags: ["JavaScript", "React", "Leaflet", "Express", "Openrouteservice"],
+      link: "https://github.com/sreeman7/RunRoute"
     }
   ],
   activities: [
     {
-      title: "Taekwondo Club Member",
-      meta: "University of Alberta, Taekwondo Club",
-      description:
-        "Actively train in taekwondo to build discipline, consistency, focus, and teamwork through regular practice and club activities."
+      title: "VP Social",
+      meta: "UCSC",
+      description: "Support the club's social programming and student engagement."
     },
     {
-      title: "Junior Mentor ",
+      title: "Science Mentor",
       meta: "Faculty of Science, University of Alberta",
-      description:
-        "Mentored junior science students by providing academic guidance, study and transition strategies. Supported faculty-led mentoring activities and promoted a positive, inclusive learning environment."
+      description: "Help first-year science students with course planning, study strategies, and campus resources."
     },
     {
-      title: "Safewalk Patroller | Trainer",
+      title: "Safewalk Patroller & Trainer",
       meta: "University of Alberta",
-      description:
-        "Provided safe walking escorts during evening and night hours, ensuring campus safety. Trained and mentored new volunteers on Safewalk procedures and emergency response."
+      description: "Provide evening walking escorts and train new volunteers on procedures and emergency response."
+    },
+    {
+      title: "Taekwondo Club Member",
+      meta: "University of Alberta",
+      description: "Train in taekwondo and participate in club activities."
     }
   ],
   skills: [
-    "Python",
-    "C99",
-    "SQL",
-    "MongoDB",
-    "Git",
-    "Linux",
-    "RISC-V",
-    "AI Automation Tools",
-    "Responsive Design",
-    "Testing",
-    "Microsoft Office"
+    "Python", "JavaScript", "TypeScript", "Kotlin", "C", "SQL", "HTML/CSS",
+    "React", "Next.js", "FastAPI", "REST APIs", "PostgreSQL", "Supabase",
+    "Git", "Linux", "Integration Testing", "Authentication & Authorization",
+    "AWS", "Amazon Bedrock", "Amazon Nova", "Vercel"
   ],
-  contactCopy: "If you want to contact me, use the form or one of these links.",
   contacts: {
     email: "gokula@ualberta.ca",
     github: "https://github.com/sreeman7",
@@ -131,7 +135,16 @@ function setLink(id, href, label) {
 function renderFacts(facts) {
   const list = document.getElementById("profile-facts");
   if (!list) return;
-  list.innerHTML = facts.map((fact) => `<li>${fact}</li>`).join("");
+  list.innerHTML = facts.map((fact) => `<li>${escapeHtml(fact)}</li>`).join("");
+}
+
+function escapeHtml(value) {
+  return String(value)
+    .replaceAll("&", "&amp;")
+    .replaceAll("<", "&lt;")
+    .replaceAll(">", "&gt;")
+    .replaceAll('"', "&quot;")
+    .replaceAll("'", "&#39;");
 }
 
 function renderTimeline(items, id, headingKey) {
@@ -143,30 +156,92 @@ function renderTimeline(items, id, headingKey) {
         <article class="timeline-item">
           <h3>${item[headingKey]}</h3>
           <p class="timeline-meta">${item.meta}</p>
-          <ul>${item.points.map((point) => `<li>${point}</li>`).join("")}</ul>
+          ${item.points.length ? `<ul>${item.points.map((point) => `<li>${point}</li>`).join("")}</ul>` : ""}
         </article>
       `
     )
     .join("");
 }
 
+let loadedProjects = [];
+
 function renderProjects(projects) {
-  const grid = document.getElementById("project-grid");
+  loadedProjects = projects;
+  fillLanguageOptions(projects);
+  applyProjectFilter();
+}
+
+function fillLanguageOptions(projects) {
+  const select = document.getElementById("project-language");
+  if (!select) return;
+
+  const previous = select.value;
+  const languages = [...new Set(projects.map((project) => project.language).filter(Boolean))]
+    .sort((a, b) => a.localeCompare(b));
+
+  select.innerHTML = [
+    `<option value="">All languages</option>`,
+    ...languages.map((language) => `<option value="${escapeHtml(language)}">${escapeHtml(language)}</option>`)
+  ].join("");
+
+  if (languages.includes(previous)) select.value = previous;
+}
+
+function applyProjectFilter() {
+  const query = (document.getElementById("project-search")?.value || "").trim().toLowerCase();
+  const language = document.getElementById("project-language")?.value || "";
+
+  const visible = loadedProjects.filter((project) => {
+    const haystack = `${project.title} ${project.description}`.toLowerCase();
+    const matchesQuery = haystack.includes(query);
+    const matchesLanguage = !language || project.language === language;
+    return matchesQuery && matchesLanguage;
+  });
+
+  paintProjectCards(visible);
+  setProjectCount(visible.length, loadedProjects.length);
+}
+
+function paintProjectCards(projects, gridId = "project-grid") {
+  const grid = document.getElementById(gridId);
   if (!grid) return;
+
+  if (!projects.length) {
+    grid.innerHTML = `<p class="project-status">No projects match that search.</p>`;
+    return;
+  }
+
   grid.innerHTML = projects
     .map(
       (project) => `
         <article class="project-card">
-          <h3><a class="project-title-link" href="${project.link}" target="_blank" rel="noreferrer">${project.title}</a></h3>
-          <p>${project.description}</p>
+          <h3><a class="project-title-link" href="${escapeHtml(project.link)}" target="_blank" rel="noreferrer">${escapeHtml(project.title)}</a></h3>
+          ${project.description ? `<p>${escapeHtml(project.description)}</p>` : ""}
           <div class="project-tags">
-            ${project.tags.map((tag) => `<span>${tag}</span>`).join("")}
+            ${project.tags.map((tag) => `<span>${escapeHtml(tag)}</span>`).join("")}
           </div>
-          <a class="project-link" href="${project.link}" target="_blank" rel="noreferrer">${project.linkLabel}</a>
+          <a class="project-link" href="${escapeHtml(project.link)}" target="_blank" rel="noreferrer">${escapeHtml(project.linkLabel || "Source Code")}</a>
         </article>
       `
     )
     .join("");
+}
+
+function setProjectCount(shown, total) {
+  const count = document.getElementById("project-count");
+  if (!count) return;
+  if (!total) {
+    count.textContent = "";
+    return;
+  }
+  count.textContent = shown === total
+    ? `${total} project${total === 1 ? "" : "s"}`
+    : `Showing ${shown} of ${total}`;
+}
+
+function setupProjectFilters() {
+  document.getElementById("project-search")?.addEventListener("input", applyProjectFilter);
+  document.getElementById("project-language")?.addEventListener("change", applyProjectFilter);
 }
 
 function renderProjectStatus(message) {
@@ -210,15 +285,16 @@ function mapGitHubReposToProjects(repos) {
 
       return {
         title: repo.name,
-        description: repo.description || "No description provided for this repository yet.",
+        description: repo.description || "",
         tags,
         link: repo.html_url,
-        linkLabel: "Open Repo"
+        linkLabel: "Open Repo",
+        language: repo.language || "Other"
       };
     });
 }
 
-async function loadGitHubProjects(username, fallbackProjects) {
+async function loadGitHubProjects(username) {
   renderProjectStatus("Loading projects from GitHub...");
 
   try {
@@ -228,8 +304,8 @@ async function loadGitHubProjects(username, fallbackProjects) {
       return;
     }
     renderProjects(mapGitHubReposToProjects(repos));
-  } catch (error) {
-    renderProjects(fallbackProjects);
+  } catch {
+    renderProjectStatus("Repositories are temporarily unavailable. Use the GitHub link to browse them directly.");
   }
 }
 
@@ -267,18 +343,17 @@ function setupProfileImage(imagePath) {
   const wrap = document.getElementById("profile-avatar-wrap");
   if (!image || !wrap) return;
 
-  image.src = imagePath;
   image.onload = () => wrap.classList.add("has-image");
   image.onerror = () => wrap.classList.remove("has-image");
+  image.src = imagePath;
+  if (image.complete && image.naturalWidth) wrap.classList.add("has-image");
 }
 
 function initializePage(data) {
-  document.title = `${data.name} | Portfolio`;
   setText("brand-name", data.name);
   setText("hero-name", data.heroTitle);
   setText("hero-role", data.role);
   setText("profile-avatar", data.initials);
-  setText("contact-copy", data.contactCopy);
   setText("footer-name", data.name);
   setupProfileImage(data.profileImage);
 
@@ -286,9 +361,11 @@ function initializePage(data) {
   renderFacts(data.facts);
   renderTimeline(data.education, "education-list", "school");
   renderTimeline(data.experience, "experience-list", "role");
-  loadGitHubProjects(data.githubUsername, data.fallbackProjects);
+  paintProjectCards(data.featuredProjects, "featured-project-grid");
+  loadGitHubProjects(data.githubUsername);
   renderActivities(data.activities);
   renderSkills(data.skills);
+  setupProjectFilters();
 
   setLink("email-link", `mailto:${data.contacts.email}`);
   setLink("github-link", data.contacts.github);

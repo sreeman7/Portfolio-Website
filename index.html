@@ -3,8 +3,16 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Portfolio</title>
-  <meta name="description" content="Personal portfolio website showcasing background, experience, projects, and contact information.">
+  <title>Sreeman Reddy Gokula | Computing Science Portfolio</title>
+  <meta name="description" content="Sreeman Reddy Gokula, third-year Computing Science student at the University of Alberta. Explore software and AI/ML projects, research, and availability for 2027 internships and co-ops.">
+  <link rel="canonical" href="https://sreeman-reddy.vercel.app/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Sreeman Reddy Gokula | Computing Science Portfolio">
+  <meta property="og:description" content="Software and AI/ML projects, research, and 2027 internship and co-op availability.">
+  <meta property="og:url" content="https://sreeman-reddy.vercel.app/">
+  <meta property="og:image" content="https://sreeman-reddy.vercel.app/assets/profile.JPG">
+  <meta name="twitter:card" content="summary">
+  <link rel="icon" type="image/jpeg" href="assets/profile.JPG">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
@@ -13,7 +21,7 @@
 <body>
   <header class="site-header">
     <div class="container nav-wrap">
-      <a class="brand" href="#top" id="brand-name">Your Name</a>
+      <a class="brand" href="#top" id="brand-name">Sreeman Reddy Gokula</a>
       <nav class="main-nav">
         <a href="#top">Home</a>
         <a href="#about">About</a>
@@ -29,11 +37,12 @@
   <main id="top">
     <section class="hero">
       <div class="hero-media">
-        <img id="hero-image" src="assets/profile.JPG" alt="Portrait photo" />
+        <img id="hero-image" src="assets/profile.JPG" alt="Sreeman Reddy Gokula" />
       </div>
       <div class="hero-content">
         <h1 id="hero-name">Hello, I am Sreeman!</h1>
-        <p class="hero-role" id="hero-role">Student, Developer, and Friendly Person</p>
+        <p class="hero-role" id="hero-role">Third-year Computing Science student at the University of Alberta</p>
+        <p class="hero-role">Available for Winter, Summer, and Fall 2027 internships and co-ops</p>
         <a class="hero-cta" href="#about">DISCOVER MORE</a>
       </div>
     </section>
@@ -44,11 +53,11 @@
         <div class="about-layout">
           <div class="about-profile-card">
             <div class="profile-avatar-wrap" id="profile-avatar-wrap">
-              <img id="profile-image" class="profile-image" src="assets/profile.JPG" alt="Profile photo" />
+              <img id="profile-image" class="profile-image" src="assets/profile.JPG" alt="Sreeman Reddy Gokula" />
               <div class="profile-avatar profile-avatar-fallback" id="profile-avatar">SR</div>
             </div>
             <ul class="profile-facts" id="profile-facts"></ul>
-            <a class="btn btn-secondary" id="resume-link" href="#" target="_blank" rel="noreferrer">Download Resume</a>
+            <a class="btn btn-secondary" id="resume-link" href="assets/resume.pdf" download="Sreeman-Reddy-Gokula-Resume.pdf">Download Resume</a>
           </div>
           <div class="about-text" id="about-copy"></div>
         </div>
@@ -71,22 +80,38 @@
 
     <section id="projects" class="section section-muted">
       <div class="container">
-        <h2 class="section-title">Projects</h2>
-        <p class="section-intro">Auto-loaded from my GitHub profile. Click any repo to open it.</p>
+        <h2 class="section-title">Featured Projects</h2>
+        <div class="project-grid" id="featured-project-grid"></div>
+        <h2 class="section-title repositories-title">GitHub Repositories</h2>
+        <p class="section-intro"><a class="project-link" href="https://github.com/sreeman7?tab=repositories">Browse all repositories on GitHub</a></p>
+        <div class="project-tools">
+          <label>
+            Search
+            <input id="project-search" type="search" placeholder="Name or description" autocomplete="off" />
+          </label>
+          <label>
+            Language
+            <select id="project-language">
+              <option value="">All languages</option>
+            </select>
+          </label>
+          <p class="project-count" id="project-count" aria-live="polite"></p>
+        </div>
         <div class="project-grid" id="project-grid"></div>
       </div>
     </section>
 
     <section id="activities" class="section">
       <div class="container">
-        <h2 class="section-title">My Extracurriculars</h2>
+        <h2 class="section-title">Leadership &amp; Extracurriculars</h2>
         <div class="activity-grid" id="activity-grid"></div>
       </div>
     </section>
 
     <section id="skills" class="section">
       <div class="container">
-        <h2 class="section-title">Skills</h2>
+        <h2 class="section-title">Technical Skills</h2>
+        <p class="section-intro">Software Development, AI/ML, Cybersecurity Fundamentals, and Cloud &amp; DevOps</p>
         <div class="chip-list" id="skills-grid"></div>
       </div>
     </section>
@@ -94,19 +119,18 @@
     <section id="contact" class="section section-muted">
       <div class="container">
         <h2 class="section-title">Get In Touch</h2>
-        <p class="section-intro" id="contact-copy">If you want to contact me, fill out the following form and I will do my best to get back to you soon.</p>
+        <p class="section-intro">For internship, co-op, or project inquiries, send a message or email me directly.</p>
         <div class="contact-grid">
           <form class="contact-form" action="https://formsubmit.co/gokula@ualberta.ca" method="POST">
             <input type="hidden" name="_subject" value="New portfolio contact submission">
-            <input type="hidden" name="_captcha" value="false">
             <input type="hidden" name="_template" value="table">
             <label>
               Name
-              <input type="text" name="name" placeholder="Your name" required />
+              <input type="text" name="name" autocomplete="name" required />
             </label>
             <label>
               Email
-              <input type="email" name="email" placeholder="you@example.com" required />
+              <input type="email" name="email" autocomplete="email" required />
             </label>
             <label>
               Subject
@@ -119,25 +143,25 @@
             <button type="submit" class="btn btn-primary">Send Message</button>
           </form>
           <div class="contact-links">
-            <a id="email-link" href="mailto:youremail@example.com">
+            <a id="email-link" href="mailto:gokula@ualberta.ca">
               <svg viewBox="0 0 24 24" aria-hidden="true">
                 <path d="M3 6h18v12H3V6zm9 6L4.5 7.5h15L12 12z"></path>
               </svg>
               <span>Email</span>
             </a>
-            <a id="github-link" href="https://github.com" target="_blank" rel="noreferrer">
+            <a id="github-link" href="https://github.com/sreeman7" target="_blank" rel="noreferrer">
               <svg viewBox="0 0 24 24" aria-hidden="true">
                 <path d="M12 .5A12 12 0 0 0 8.2 23c.6.1.8-.3.8-.6v-2.2c-3.3.7-4-1.4-4-1.4-.5-1.3-1.2-1.6-1.2-1.6-1-.7.1-.7.1-.7 1.1.1 1.7 1.2 1.7 1.2 1 .1.7 2.6 3.5 1.8.1-.8.4-1.3.7-1.6-2.7-.3-5.6-1.3-5.6-6A4.7 4.7 0 0 1 6 7.9a4.3 4.3 0 0 1 .1-3.1s1-.3 3.3 1.2a11.6 11.6 0 0 1 6 0C17.7 4.5 18.7 4.8 18.7 4.8a4.3 4.3 0 0 1 .1 3.1 4.7 4.7 0 0 1 1.2 3.2c0 4.7-2.9 5.7-5.6 6 .4.3.8 1 .8 2v3c0 .3.2.7.8.6A12 12 0 0 0 12 .5z"></path>
               </svg>
               <span>GitHub</span>
             </a>
-            <a id="linkedin-link" href="https://linkedin.com" target="_blank" rel="noreferrer">
+            <a id="linkedin-link" href="https://www.linkedin.com/in/sreeman-reddy-gokula-3674b02b5/" target="_blank" rel="noreferrer">
               <svg viewBox="0 0 24 24" aria-hidden="true">
                 <path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9h4v12H3V9zm7 0h3.8v1.7h.1a4.1 4.1 0 0 1 3.7-2c3.9 0 4.6 2.6 4.6 5.9V21h-4v-5.5c0-1.3 0-3-1.9-3s-2.2 1.5-2.2 2.9V21h-4V9z"></path>
               </svg>
               <span>LinkedIn</span>
             </a>
-            <a id="youtube-link" href="https://youtube.com" target="_blank" rel="noreferrer">
+            <a id="youtube-link" href="https://www.youtube.com/@SreemanReddyGokula" target="_blank" rel="noreferrer">
               <svg viewBox="0 0 24 24" aria-hidden="true">
                 <path d="M23 8.2a3 3 0 0 0-2.1-2.1C19 5.5 12 5.5 12 5.5s-7 0-8.9.6A3 3 0 0 0 1 8.2 31.4 31.4 0 0 0 .5 12c0 1.3.1 2.5.5 3.8a3 3 0 0 0 2.1 2.1c1.9.6 8.9.6 8.9.6s7 0 8.9-.6a3 3 0 0 0 2.1-2.1c.4-1.3.5-2.5.5-3.8s-.1-2.5-.5-3.8zM9.8 15.2V8.8l5.6 3.2-5.6 3.2z"></path>
               </svg>
@@ -151,7 +175,7 @@
 
   <footer class="site-footer">
     <div class="container">
-      <p>© <span id="year"></span> <span id="footer-name">Your Name</span>.</p>
+      <p>© <span id="year">2026</span> <span id="footer-name">Sreeman Reddy Gokula</span></p>
     </div>
   </footer>
 

@@ -1,142 +1,118 @@
 const portfolioData = {
-  name: "Sreeman Reddy Gokula",
-  heroTitle: "Hello, I am Sreeman!",
-  role: "Third-year Computing Science student at the University of Alberta",
-  initials: "SR",
   githubUsername: "sreeman7",
-  profileImage: "assets/profile.JPG",
-  about: [
-    "I'm a third-year Computing Science student in the Artificial Intelligence option at the University of Alberta. I build full-stack software and AI/ML applications, and I'm developing my skills in cybersecurity fundamentals, cloud, and DevOps.",
-    "Outside of computing, I enjoy running marathons, travelling, hiking, and training in taekwondo."
-  ],
-  facts: [
-    "Edmonton, Alberta",
-    "Available for Winter, Summer, and Fall 2027 internships and co-ops"
-  ],
-  education: [
+  featuredProjects: [
     {
-      school: "University of Alberta",
-      meta: "BSc in Computing Science, Artificial Intelligence Option | Expected 2028",
-      points: [
-        "Third-year student with interests in software development, AI/ML, cybersecurity fundamentals, and cloud and DevOps."
+      title: "DevPilot AI",
+      image: "devpilot",
+      description: "A developer assistant for reviewing code, debugging by voice, and finding relevant documentation.",
+      tags: ["Python", "FastAPI", "React", "Amazon Nova", "Bedrock"],
+      link: "https://github.com/sreeman7/devpilot-ai",
+      details: [
+        "Built for the 2026 Amazon Nova AI Hackathon. Developers can review a code snippet, inspect a repository, or share a screenshot of an issue.",
+        "Integrated Amazon Nova through Bedrock and validated the model’s responses. The review panel ranks findings by severity and shows suggested changes alongside the original code."
+      ]
+    },
+    {
+      title: "Cross-Platform Automation",
+      image: "automation",
+      description: "A video publishing pipeline that takes Instagram Reels through caption generation and TikTok publishing.",
+      tags: ["FastAPI", "Celery", "Redis", "React", "Docker"],
+      link: "https://github.com/sreeman7/Cross-Platform-Automation",
+      details: [
+        "Built REST endpoints and background jobs for processing videos. A React dashboard shows how each job progresses, with status stored in PostgreSQL and media stored in Cloudflare R2.",
+        "Configured Docker Compose for local development and GitHub Actions to run backend tests, enforce a coverage threshold, and check the frontend build."
+      ]
+    },
+    {
+      title: "SciMentor",
+      image: "scimentor",
+      description: "A private workspace where science mentors and students can schedule meetings, message each other, and share resources.",
+      tags: ["Next.js", "TypeScript", "PostgreSQL", "Supabase"],
+      link: "https://github.com/sreeman7/SciMentor",
+      details: [
+        "Created an independent mentoring portal with verified sign-in, invitations tied to an email address, and private conversations.",
+        "Enforced access permissions on the server and in the database. Tested overlapping bookings and verified that a failed reschedule preserves the original appointment."
+      ]
+    },
+    {
+      title: "YardSense",
+      image: "yardsense",
+      description: "A planning tool that compares the cost of moving, renting, or buying construction equipment across job sites.",
+      tags: ["Python", "FastAPI", "SQLite", "PuLP/CBC"],
+      link: "https://github.com/singhg349-wq/yardsense-nathacks26",
+      details: [
+        "Our natHacks 2026 team built a prototype that replans equipment assignments as construction schedules change.",
+        "I contributed to backend APIs, CSV imports, and allocation logic that accounts for overlapping dates. On a test set of 16 synthetic requests, the exact solver modelled a 2.1% lower cost than the greedy approach."
+      ]
+    },
+    {
+      title: "Blackout Protocol OS",
+      image: "blackout",
+      description: "An offline-first iOS app that helps Alberta households prioritize actions during power outages.",
+      tags: ["Next.js", "TypeScript", "React", "Capacitor"],
+      link: "https://github.com/sreeman7/One-Stack_Blackout-Protocol-OS",
+      details: [
+        "Built a rules-based assessment that uses household needs, available supplies, and outage conditions to explain which actions to take first.",
+        "Kept profiles and checklists on the device so they remain available during network outages. Added local backup and restore, emergency message templates, and location-based resources."
+      ]
+    },
+    {
+      title: "RunRoute AI",
+      image: "runroute",
+      description: "A running route planner that fits designs made from shapes, text, and image outlines to nearby streets.",
+      tags: ["JavaScript", "React", "Leaflet", "Express", "Openrouteservice"],
+      link: "https://github.com/sreeman7/RunRoute",
+      details: [
+        "The editor extracts an outline in the browser. Runners can rotate, resize, and place it on the map before requesting a street route.",
+        "Built a comparison view that overlays the walking route on the original design and shows the difference in distance and shape. Runners can save a route locally or export GPX and KML files."
       ]
     }
   ],
   experience: [
     {
-      role: "Undergraduate Research Assistant, Mathematical Billiards Project",
-      meta: "University of Alberta | May 2026 to September 2026",
-      points: [
-        "Investigated periodic trajectories and illumination in polygonal billiards through computational experiments.",
-        "Ran parameter searches, verified geometric coverings, and documented results for the research team."
-      ]
+      title: "Undergraduate Research Assistant",
+      meta: "University of Alberta · May to September 2026",
+      description: "Studied how paths repeat and how light travels across polygonal billiard tables. I ran computational experiments, checked trajectory patterns, and documented results for the research team."
     },
     {
-      role: "Student Consultant, Digital Transformation & Automation",
-      meta: "May 2025 to August 2025",
-      points: [
-        "Analyzed business workflows and built AI-assisted workflows for reporting and summarization.",
-        "Gathered stakeholder requirements and presented implementation recommendations."
-      ]
+      title: "Student Consultant",
+      meta: "Digital Transformation & Automation · May to August 2025",
+      description: "Mapped business processes with stakeholders and built four AI-assisted workflows to automate recurring reports and summaries."
     },
     {
-      role: "Athletics Event Staff",
-      meta: "Event Operations",
-      points: []
-    }
-  ],
-  featuredProjects: [
-    {
-      title: "DevPilot AI",
-      description: "AI developer copilot for code review, voice debugging, and documentation research. Built for the 2026 Amazon Nova AI Hackathon.",
-      tags: ["React", "FastAPI", "Python", "Amazon Bedrock", "Amazon Nova"],
-      link: "https://github.com/sreeman7/devpilot-ai"
-    },
-    {
-      title: "Cross-Platform Automation",
-      description: "Full-stack workflow that processes Instagram Reels, generates captions, publishes to TikTok, and tracks job status.",
-      tags: ["Python", "FastAPI", "Celery", "React"],
-      link: "https://github.com/sreeman7/Cross-Platform-Automation"
-    },
-    {
-      title: "SciMentor",
-      description: "Independent mentoring portal with meeting scheduling, private messaging, and resource sharing.",
-      tags: ["Next.js", "TypeScript", "Supabase", "PostgreSQL"],
-      link: "https://github.com/sreeman7/SciMentor"
-    },
-    {
-      title: "YardSense",
-      description: "natHacks 2026 team prototype for construction equipment planning. I contributed to group allocation, schedule replanning, and CSV imports.",
-      tags: ["Python", "FastAPI", "React", "SQLite", "PuLP"],
-      link: "https://github.com/singhg349-wq/yardsense-nathacks26"
-    },
-    {
-      title: "Blackout Protocol OS",
-      description: "Offline-first iOS decision-support app for Alberta power outages, with explainable risk assessments and local data storage.",
-      tags: ["Next.js", "TypeScript", "React", "Capacitor"],
-      link: "https://github.com/sreeman7/One-Stack_Blackout-Protocol-OS"
-    },
-    {
-      title: "RunRoute AI",
-      description: "Map-based running route planner that turns shapes, text, and image outlines into route designs and supports GPX and KML export.",
-      tags: ["JavaScript", "React", "Leaflet", "Express", "Openrouteservice"],
-      link: "https://github.com/sreeman7/RunRoute"
+      title: "Athletics Event Staff",
+      meta: "Event operations"
     }
   ],
   activities: [
     {
-      title: "VP Social",
-      meta: "UCSC",
-      description: "Support the club's social programming and student engagement."
+      title: "Media & Public Representative",
+      meta: "Undergraduate Cybersecurity Club (UCSC) · October 2026 to present",
+      description: "I coordinate outreach and promote cybersecurity workshops, technical events, and networking opportunities for students."
     },
     {
-      title: "Science Mentor",
-      meta: "Faculty of Science, University of Alberta",
-      description: "Help first-year science students with course planning, study strategies, and campus resources."
+      title: "Junior Science Mentor",
+      meta: "Faculty of Science, University of Alberta · January 2026 to present",
+      description: "I help first-year science students plan courses, develop study habits, and find campus resources."
     },
     {
       title: "Safewalk Patroller & Trainer",
-      meta: "University of Alberta",
-      description: "Provide evening walking escorts and train new volunteers on procedures and emergency response."
+      meta: "University of Alberta · January 2025 to present",
+      description: "I provide evening walking escorts and train volunteers in safety procedures, communication, and emergency response."
     },
     {
       title: "Taekwondo Club Member",
-      meta: "University of Alberta",
-      description: "Train in taekwondo and participate in club activities."
+      meta: "University of Alberta"
     }
   ],
-  skills: [
-    "Python", "JavaScript", "TypeScript", "Kotlin", "C", "SQL", "HTML/CSS",
-    "React", "Next.js", "FastAPI", "REST APIs", "PostgreSQL", "Supabase",
-    "Git", "Linux", "Integration Testing", "Authentication & Authorization",
-    "AWS", "Amazon Bedrock", "Amazon Nova", "Vercel"
-  ],
-  contacts: {
-    email: "gokula@ualberta.ca",
-    github: "https://github.com/sreeman7",
-    linkedin: "https://www.linkedin.com/in/sreeman-reddy-gokula-3674b02b5/",
-    resume: "assets/resume.pdf",
-    youtube: "https://www.youtube.com/@SreemanReddyGokula"
+  skills: {
+    "Software development": "Python, TypeScript, JavaScript, SQL, Kotlin, C, HTML/CSS, React, Next.js, FastAPI",
+    "AI & machine learning": "Amazon Bedrock, Amazon Nova, LLM integration, reinforcement learning, search and planning",
+    "Data & backend": "PostgreSQL, Supabase, SQLite, Redis, Celery, REST APIs",
+    "Cybersecurity fundamentals": "Authentication, role-based access control, row-level security, input validation",
+    "Cloud & DevOps": "AWS, Cloudflare R2, Docker, GitHub Actions, CI/CD, Git, Linux, unit and integration testing"
   }
 };
-
-function setText(id, value) {
-  const element = document.getElementById(id);
-  if (element) element.textContent = value;
-}
-
-function setLink(id, href, label) {
-  const element = document.getElementById(id);
-  if (!element) return;
-  element.href = href;
-  if (label) element.textContent = label;
-}
-
-function renderFacts(facts) {
-  const list = document.getElementById("profile-facts");
-  if (!list) return;
-  list.innerHTML = facts.map((fact) => `<li>${escapeHtml(fact)}</li>`).join("");
-}
 
 function escapeHtml(value) {
   return String(value)
@@ -147,234 +123,214 @@ function escapeHtml(value) {
     .replaceAll("'", "&#39;");
 }
 
-function renderTimeline(items, id, headingKey) {
-  const container = document.getElementById(id);
-  if (!container) return;
-  container.innerHTML = items
-    .map(
-      (item) => `
-        <article class="timeline-item">
-          <h3>${item[headingKey]}</h3>
-          <p class="timeline-meta">${item.meta}</p>
-          ${item.points.length ? `<ul>${item.points.map((point) => `<li>${point}</li>`).join("")}</ul>` : ""}
-        </article>
-      `
-    )
-    .join("");
+function icon(id) {
+  return `<svg aria-hidden="true"><use href="#${id}"/></svg>`;
 }
 
-let loadedProjects = [];
-
-function renderProjects(projects) {
-  loadedProjects = projects;
-  fillLanguageOptions(projects);
-  applyProjectFilter();
-}
-
-function fillLanguageOptions(projects) {
-  const select = document.getElementById("project-language");
-  if (!select) return;
-
-  const previous = select.value;
-  const languages = [...new Set(projects.map((project) => project.language).filter(Boolean))]
-    .sort((a, b) => a.localeCompare(b));
-
-  select.innerHTML = [
-    `<option value="">All languages</option>`,
-    ...languages.map((language) => `<option value="${escapeHtml(language)}">${escapeHtml(language)}</option>`)
-  ].join("");
-
-  if (languages.includes(previous)) select.value = previous;
-}
-
-function applyProjectFilter() {
-  const query = (document.getElementById("project-search")?.value || "").trim().toLowerCase();
-  const language = document.getElementById("project-language")?.value || "";
-
-  const visible = loadedProjects.filter((project) => {
-    const haystack = `${project.title} ${project.description}`.toLowerCase();
-    const matchesQuery = haystack.includes(query);
-    const matchesLanguage = !language || project.language === language;
-    return matchesQuery && matchesLanguage;
-  });
-
-  paintProjectCards(visible);
-  setProjectCount(visible.length, loadedProjects.length);
-}
-
-function paintProjectCards(projects, gridId = "project-grid") {
-  const grid = document.getElementById(gridId);
-  if (!grid) return;
-
-  if (!projects.length) {
-    grid.innerHTML = `<p class="project-status">No projects match that search.</p>`;
-    return;
-  }
-
-  grid.innerHTML = projects
-    .map(
-      (project) => `
-        <article class="project-card">
-          <h3><a class="project-title-link" href="${escapeHtml(project.link)}" target="_blank" rel="noreferrer">${escapeHtml(project.title)}</a></h3>
-          ${project.description ? `<p>${escapeHtml(project.description)}</p>` : ""}
-          <div class="project-tags">
-            ${project.tags.map((tag) => `<span>${escapeHtml(tag)}</span>`).join("")}
+function renderFeatured(projects) {
+  const grid = document.getElementById("featured-project-grid");
+  grid.innerHTML = projects.map((project, index) => {
+    const title = escapeHtml(project.title);
+    const source = `<a class="text-link source" href="${project.link}" target="_blank" rel="noreferrer"
+      aria-label="Source code for ${title} on GitHub">${icon("github")} Source code</a>`;
+    const image = `<img src="assets/${project.image}.webp" loading="lazy" alt="">`;
+    const tags = `<div class="project-tags">${project.tags.map(tag => `<span>${escapeHtml(tag)}</span>`).join("")}</div>`;
+    return `
+      <article class="project-card">
+        ${image}
+        <div class="project-body">
+          <h3><a href="${project.link}" target="_blank" rel="noreferrer">${title}</a></h3>
+          <p>${escapeHtml(project.description)}</p>
+          ${tags}
+          <div class="project-actions">
+            <button type="button" class="text-link" aria-haspopup="dialog" aria-label="View details for ${title}">
+              View details ${icon("arrow")}
+            </button>
+            ${source}
           </div>
-          <a class="project-link" href="${escapeHtml(project.link)}" target="_blank" rel="noreferrer">${escapeHtml(project.linkLabel || "Source Code")}</a>
-        </article>
-      `
-    )
-    .join("");
-}
+        </div>
+        <dialog aria-labelledby="detail-${index}">
+          <form method="dialog">
+            <button class="close" aria-label="Close details" autofocus>
+              <svg aria-hidden="true" viewBox="0 0 24 24"><path d="m6 6 12 12M6 18 18 6"/></svg>
+            </button>
+          </form>
+          ${image}
+          <div class="project-body">
+            <h2 id="detail-${index}">${title}</h2>
+            ${project.details.map(text => `<p>${escapeHtml(text)}</p>`).join("")}
+            ${tags}
+            ${source}
+          </div>
+        </dialog>
+      </article>`;
+  }).join("");
 
-function setProjectCount(shown, total) {
-  const count = document.getElementById("project-count");
-  if (!count) return;
-  if (!total) {
-    count.textContent = "";
-    return;
+  for (const card of grid.children) {
+    const dialog = card.querySelector("dialog");
+    card.querySelector(".project-actions button").addEventListener("click", () => {
+      dialog.showModal();
+      dialog.scrollTop = 0;
+    });
+    dialog.addEventListener("click", event => {
+      if (event.target === dialog) dialog.close();
+    });
   }
-  count.textContent = shown === total
-    ? `${total} project${total === 1 ? "" : "s"}`
-    : `Showing ${shown} of ${total}`;
 }
 
-function setupProjectFilters() {
-  document.getElementById("project-search")?.addEventListener("input", applyProjectFilter);
-  document.getElementById("project-language")?.addEventListener("change", applyProjectFilter);
+function renderTimeline(items, id) {
+  document.getElementById(id).innerHTML = items.map(item => `
+    <article>
+      <h4>${escapeHtml(item.title)}</h4>
+      <p class="meta">${escapeHtml(item.meta)}</p>
+      ${item.description ? `<p>${escapeHtml(item.description)}</p>` : ""}
+    </article>
+  `).join("");
 }
 
-function renderProjectStatus(message) {
-  const grid = document.getElementById("project-grid");
-  if (!grid) return;
-  grid.innerHTML = `<p class="project-status">${message}</p>`;
+function renderSkills(skills) {
+  document.getElementById("skills-grid").innerHTML = Object.entries(skills)
+    .map(([area, tools]) => `
+      <div class="skill-group">
+        <h4>${escapeHtml(area)}</h4>
+        <p>${escapeHtml(tools)}</p>
+      </div>
+    `).join("");
 }
 
 async function fetchAllGitHubRepos(username) {
   const repos = [];
-  let page = 1;
   const perPage = 100;
-
-  while (true) {
+  for (let page = 1; ; page++) {
     const response = await fetch(
-      `https://api.github.com/users/${username}/repos?per_page=${perPage}&page=${page}&sort=updated`
+      `https://api.github.com/users/${username}/repos?per_page=${perPage}&page=${page}&sort=updated`,
+      { signal: AbortSignal.timeout(12000) }
     );
-
-    if (!response.ok) {
-      throw new Error(`GitHub API error: ${response.status}`);
-    }
-
-    const pageItems = await response.json();
-    repos.push(...pageItems);
-
-    if (pageItems.length < perPage) break;
-    page += 1;
+    if (!response.ok) throw new Error(`GitHub API error: ${response.status}`);
+    const items = await response.json();
+    repos.push(...items);
+    if (items.length < perPage) return repos;
   }
-
-  return repos;
-}
-
-function mapGitHubReposToProjects(repos) {
-  return repos
-    .sort((a, b) => new Date(b.updated_at) - new Date(a.updated_at))
-    .map((repo) => {
-      const tags = [];
-      if (repo.language) tags.push(repo.language);
-      tags.push(`★ ${repo.stargazers_count}`);
-      tags.push(`Forks ${repo.forks_count}`);
-
-      return {
-        title: repo.name,
-        description: repo.description || "",
-        tags,
-        link: repo.html_url,
-        linkLabel: "Open Repo",
-        language: repo.language || "Other"
-      };
-    });
 }
 
 async function loadGitHubProjects(username) {
-  renderProjectStatus("Loading projects from GitHub...");
+  const grid = document.getElementById("project-grid");
+  const count = document.getElementById("project-count");
+  const search = document.getElementById("project-search");
+  const language = document.getElementById("project-language");
+  count.textContent = "Loading repositories…";
 
+  let repos;
   try {
-    const repos = await fetchAllGitHubRepos(username);
-    if (!repos.length) {
-      renderProjectStatus("No public repositories found yet.");
-      return;
-    }
-    renderProjects(mapGitHubReposToProjects(repos));
+    repos = await fetchAllGitHubRepos(username);
   } catch {
-    renderProjectStatus("Repositories are temporarily unavailable. Use the GitHub link to browse them directly.");
+    count.textContent = "Couldn’t load repositories. Browse them directly on GitHub.";
+    return;
   }
+  if (!repos.length) {
+    count.textContent = "No public repositories found.";
+    return;
+  }
+
+  const languages = new Set(repos.map(repo => repo.language || "Other"));
+  for (const name of [...languages].sort()) language.add(new Option(name, name));
+
+  function filter() {
+    const query = search.value.trim().toLowerCase();
+    const visible = repos.filter(repo =>
+      (!language.value || language.value === (repo.language || "Other")) &&
+      `${repo.name} ${repo.description || ""}`.toLowerCase().includes(query)
+    );
+    count.textContent = visible.length
+      ? `Showing ${visible.length} of ${repos.length} repositories`
+      : "No matches. Try another search or language.";
+    grid.innerHTML = visible.map(repo => {
+      const tags = [repo.language, `Stars ${repo.stargazers_count}`, `Forks ${repo.forks_count}`].filter(Boolean);
+      return `
+        <a class="repo" href="https://github.com/${username}/${encodeURIComponent(repo.name)}" target="_blank" rel="noreferrer">
+          <h3>${escapeHtml(repo.name)} ${icon("out")}</h3>
+          ${repo.description ? `<p>${escapeHtml(repo.description)}</p>` : ""}
+          <small>${escapeHtml(tags.join(" · "))}</small>
+        </a>`;
+    }).join("");
+  }
+
+  search.disabled = language.disabled = false;
+  search.addEventListener("input", filter);
+  language.addEventListener("change", filter);
+  filter();
 }
 
-function renderSkills(skills) {
-  const grid = document.getElementById("skills-grid");
-  if (!grid) return;
-  grid.className = "chip-list";
-  grid.innerHTML = skills.map((skill) => `<span>${skill}</span>`).join("");
+function setupNavigation() {
+  const menu = document.getElementById("menu");
+  const nav = document.getElementById("main-nav");
+  const links = [...nav.querySelectorAll("a")];
+  const sections = links.map(link => document.querySelector(link.hash));
+
+  function setMenu(open) {
+    menu.setAttribute("aria-expanded", String(open));
+    nav.classList.toggle("open", open);
+  }
+  menu.addEventListener("click", () => {
+    const open = !nav.classList.contains("open");
+    setMenu(open);
+    if (open) links[0].focus({ preventScroll: true });
+  });
+  document.addEventListener("click", event => {
+    if (!menu.contains(event.target)) setMenu(false);
+  });
+  document.addEventListener("focusin", event => {
+    if (!nav.contains(event.target) && !menu.contains(event.target)) setMenu(false);
+  });
+  document.addEventListener("keydown", event => {
+    if (event.key === "Escape" && nav.classList.contains("open")) {
+      setMenu(false);
+      menu.focus();
+    }
+  });
+
+  function highlightSection() {
+    const bottom = window.scrollY + window.innerHeight >= document.documentElement.scrollHeight - 2;
+    const current = bottom ? links.length - 1 :
+      sections.findLastIndex(section => section.getBoundingClientRect().top <= 120);
+    links.forEach((link, index) => {
+      if (index === current) link.setAttribute("aria-current", "location");
+      else link.removeAttribute("aria-current");
+    });
+  }
+  window.addEventListener("scroll", highlightSection, { passive: true });
+  window.addEventListener("resize", () => {
+    if (menu.offsetWidth === 0) setMenu(false);
+    highlightSection();
+  });
+  highlightSection();
+
+  const repositories = document.getElementById("repositories");
+  document.getElementById("browse").addEventListener("click", () => repositories.open = true);
+  if (location.hash === "#repositories") repositories.open = true;
 }
 
-function renderActivities(activities) {
-  const grid = document.getElementById("activity-grid");
-  if (!grid) return;
-  grid.innerHTML = activities
-    .map(
-      (activity) => `
-        <article class="activity-card">
-          <h3>${activity.title}</h3>
-          <p class="activity-meta">${activity.meta}</p>
-          <p>${activity.description}</p>
-        </article>
-      `
-    )
-    .join("");
+function setupTheme() {
+  const button = document.getElementById("theme");
+  const root = document.documentElement;
+  button.setAttribute("aria-pressed", String(root.dataset.theme === "dark"));
+  button.addEventListener("click", () => {
+    const dark = root.dataset.theme !== "dark";
+    root.dataset.theme = dark ? "dark" : "light";
+    button.setAttribute("aria-pressed", String(dark));
+    try {
+      localStorage.setItem("theme", root.dataset.theme);
+    } catch {
+      // The toggle still works when storage is disabled.
+    }
+  });
 }
 
-function renderAboutParagraphs(paragraphs) {
-  const container = document.getElementById("about-copy");
-  if (!container) return;
-  container.innerHTML = paragraphs.map((text) => `<p>${text}</p>`).join("");
-}
-
-function setupProfileImage(imagePath) {
-  const image = document.getElementById("profile-image");
-  const wrap = document.getElementById("profile-avatar-wrap");
-  if (!image || !wrap) return;
-
-  image.onload = () => wrap.classList.add("has-image");
-  image.onerror = () => wrap.classList.remove("has-image");
-  image.src = imagePath;
-  if (image.complete && image.naturalWidth) wrap.classList.add("has-image");
-}
-
-function initializePage(data) {
-  setText("brand-name", data.name);
-  setText("hero-name", data.heroTitle);
-  setText("hero-role", data.role);
-  setText("profile-avatar", data.initials);
-  setText("footer-name", data.name);
-  setupProfileImage(data.profileImage);
-
-  renderAboutParagraphs(data.about);
-  renderFacts(data.facts);
-  renderTimeline(data.education, "education-list", "school");
-  renderTimeline(data.experience, "experience-list", "role");
-  paintProjectCards(data.featuredProjects, "featured-project-grid");
-  loadGitHubProjects(data.githubUsername);
-  renderActivities(data.activities);
-  renderSkills(data.skills);
-  setupProjectFilters();
-
-  setLink("email-link", `mailto:${data.contacts.email}`);
-  setLink("github-link", data.contacts.github);
-  setLink("linkedin-link", data.contacts.linkedin);
-  setLink("youtube-link", data.contacts.youtube);
-  setLink("resume-link", data.contacts.resume);
-}
-
-initializePage(portfolioData);
-
-const yearElement = document.getElementById("year");
-if (yearElement) yearElement.textContent = new Date().getFullYear();
+renderFeatured(portfolioData.featuredProjects);
+renderTimeline(portfolioData.experience, "experience-list");
+renderTimeline(portfolioData.activities, "activity-grid");
+renderSkills(portfolioData.skills);
+setupTheme();
+setupNavigation();
+loadGitHubProjects(portfolioData.githubUsername);
+document.getElementById("year").textContent = new Date().getFullYear();

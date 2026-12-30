@@ -3,19 +3,17 @@ const portfolioData = {
   featuredProjects: [
     {
       title: "DevPilot AI",
-      image: "devpilot",
-      description: "A developer assistant for reviewing code, debugging by voice, and finding relevant documentation.",
+      description: "For the Amazon Nova AI Hackathon, I built a code reviewer you can talk to while debugging.",
       tags: ["Python", "FastAPI", "React", "Amazon Nova", "Bedrock"],
       link: "https://github.com/sreeman7/devpilot-ai",
       details: [
-        "Built for the 2026 Amazon Nova AI Hackathon. Developers can review a code snippet, inspect a repository, or share a screenshot of an issue.",
+        "My 2026 hackathon project lets developers review a code snippet, inspect a repository, or share a screenshot of a bug. It can also look up relevant documentation.",
         "Integrated Amazon Nova through Bedrock and validated the model’s responses. The review panel ranks findings by severity and shows suggested changes alongside the original code."
       ]
     },
     {
       title: "Cross-Platform Automation",
-      image: "automation",
-      description: "A video publishing pipeline that takes Instagram Reels through caption generation and TikTok publishing.",
+      description: "Background jobs turn Instagram Reels into captioned TikTok posts. I built a dashboard to track each video.",
       tags: ["FastAPI", "Celery", "Redis", "React", "Docker"],
       link: "https://github.com/sreeman7/Cross-Platform-Automation",
       details: [
@@ -25,8 +23,7 @@ const portfolioData = {
     },
     {
       title: "SciMentor",
-      image: "scimentor",
-      description: "A private workspace where science mentors and students can schedule meetings, message each other, and share resources.",
+      description: "I mentor first-year science students. SciMentor brings scheduling, private messages, and shared resources into one place.",
       tags: ["Next.js", "TypeScript", "PostgreSQL", "Supabase"],
       link: "https://github.com/sreeman7/SciMentor",
       details: [
@@ -36,8 +33,7 @@ const portfolioData = {
     },
     {
       title: "YardSense",
-      image: "yardsense",
-      description: "A planning tool that compares the cost of moving, renting, or buying construction equipment across job sites.",
+      description: "At natHacks, my team built a tool to compare the cost of moving, renting, or buying equipment across job sites.",
       tags: ["Python", "FastAPI", "SQLite", "PuLP/CBC"],
       link: "https://github.com/singhg349-wq/yardsense-nathacks26",
       details: [
@@ -47,8 +43,7 @@ const portfolioData = {
     },
     {
       title: "Blackout Protocol OS",
-      image: "blackout",
-      description: "An offline-first iOS app that helps Alberta households prioritize actions during power outages.",
+      description: "When the power goes out, this iOS app helps Alberta households decide what to do first. The checklist works offline.",
       tags: ["Next.js", "TypeScript", "React", "Capacitor"],
       link: "https://github.com/sreeman7/One-Stack_Blackout-Protocol-OS",
       details: [
@@ -58,8 +53,7 @@ const portfolioData = {
     },
     {
       title: "RunRoute AI",
-      image: "runroute",
-      description: "A running route planner that fits designs made from shapes, text, and image outlines to nearby streets.",
+      description: "I built RunRoute to turn a drawing into a run. It finds streets that trace the outline of a shape, word, or image.",
       tags: ["JavaScript", "React", "Leaflet", "Express", "Openrouteservice"],
       link: "https://github.com/sreeman7/RunRoute",
       details: [
@@ -133,11 +127,9 @@ function renderFeatured(projects) {
     const title = escapeHtml(project.title);
     const source = `<a class="text-link source" href="${project.link}" target="_blank" rel="noreferrer"
       aria-label="Source code for ${title} on GitHub">${icon("github")} Source code</a>`;
-    const image = `<img src="assets/${project.image}.webp" loading="lazy" alt="">`;
-    const tags = `<div class="project-tags">${project.tags.map(tag => `<span>${escapeHtml(tag)}</span>`).join("")}</div>`;
+    const tags = `<div class="project-tags">${project.tags.map(tag => `<span>${escapeHtml(tag)}</span>`).join(", ")}</div>`;
     return `
       <article class="project-card">
-        ${image}
         <div class="project-body">
           <h3><a href="${project.link}" target="_blank" rel="noreferrer">${title}</a></h3>
           <p>${escapeHtml(project.description)}</p>
@@ -155,7 +147,6 @@ function renderFeatured(projects) {
               <svg aria-hidden="true" viewBox="0 0 24 24"><path d="m6 6 12 12M6 18 18 6"/></svg>
             </button>
           </form>
-          ${image}
           <div class="project-body">
             <h2 id="detail-${index}">${title}</h2>
             ${project.details.map(text => `<p>${escapeHtml(text)}</p>`).join("")}
